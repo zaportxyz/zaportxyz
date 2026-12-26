@@ -10,7 +10,7 @@ Put stocks onchain and anyone can read what you own, how much, and when you sell
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/seal-dark.png"><img src="assets/seal-light.png" width="100%" alt="You see your mix of Nvidia, Tesla, Nasdaq 100 and Circle. The chain sees sealed boxes and a group total of 2,235 dollars."></picture>
 
-<sub>The mix is an example. The group total is from run 2 on BNB Chain testnet, with sample stocks and test dollars.</sub>
+<sub>The mix is an example. The group total is from an earlier run on BNB Chain testnet, with sample stocks and test dollars.</sub>
 
 ### What you can load on board
 
@@ -37,13 +37,13 @@ Put stocks onchain and anyone can read what you own, how much, and when you sell
 
 Here is a real one. Open any step:
 
-| Run 2 | What to look for |
+| Run 1 | What to look for |
 | :-- | :-- |
-| [Start](https://testnet.bscscan.com/tx/0x0064e5955618239b53527f050720a8da74ca17b88c39157bd46d2364ec99db28) | Prices are fixed and orders close |
-| [Count](https://testnet.bscscan.com/tx/0xbf56559eaf2712a477ece9f1df4ae0ff45252fa8a387b100acfcc4f7b50685f3) | Every plan is worked out while still encrypted |
-| [Open the totals](https://testnet.bscscan.com/tx/0xc1c44b8aeda2be66f0386c87c67ab795188f4c15b14bf95bc504db2451850f4d) | Four totals, with a proof that they are right |
-| [Collect the dollars](https://testnet.bscscan.com/tx/0xe9a73475da72c767461d47d65b930f40c74cb54914bfa1eaff521c40d5418eb0) | One amount leaves the encrypted dollars |
-| [Trade](https://testnet.bscscan.com/tx/0xeb802288296e7cb5369b6f7529c349726aa8710aa54f16a0e6aaaa913de25b42) | The vault trades and opens again |
+| [Start](https://testnet.bscscan.com/tx/0x4096ea99b257db8db3f5bb36288249dad322d5cb4447163456cac57e210b0476) | Prices are fixed and orders close |
+| [Count](https://testnet.bscscan.com/tx/0x08501772cde65a2ac7b25eb78838f722288db708c85fac5535fce44f0c72fbcf) | Every plan is worked out while still encrypted |
+| [Open the totals](https://testnet.bscscan.com/tx/0x730e5d3eb730c15de55b9ec6b94c15dc88be3a56314af660d58573c2a43bdac5) | Four totals, with a proof that they are right |
+| [Collect the dollars](https://testnet.bscscan.com/tx/0xead66c63de917cb308eb77016c82236958101e7167393c024f0c294753aeb779) | One amount leaves the encrypted dollars |
+| [Trade](https://testnet.bscscan.com/tx/0xb6284c2afda63c85ef69bfd67be2f49d05064a661235620b2a155684fd326aa4) | The vault trades and opens again |
 
 ### Who can see what
 
@@ -76,7 +76,9 @@ This is a shortened sketch. The full contract also handles floors, goals, income
 
 | Contract | Address |
 | :-- | :-- |
-| Vault | [`0xFa30F953D9Fb1f26CD353bA041DE8a5A5718f1D2`](https://testnet.bscscan.com/address/0xFa30F953D9Fb1f26CD353bA041DE8a5A5718f1D2) |
+| Vault | [`0x673b168f2fAb907De277dbB4B29a5D7d45fEa4C2`](https://testnet.bscscan.com/address/0x673b168f2fAb907De277dbB4B29a5D7d45fEa4C2) |
+| Gift box | [`0x8c5d8D909332E01894Aa52613813C70470E3Ef30`](https://testnet.bscscan.com/address/0x8c5d8D909332E01894Aa52613813C70470E3Ef30) |
+| Group jar | [`0xce720aaa2747F667084632eB5C394132E0496F64`](https://testnet.bscscan.com/address/0xce720aaa2747F667084632eB5C394132E0496F64) |
 | Sample market | [`0xA6208AC5580d3e4bD38fA8CF2E61b5Aa8F6D63Ff`](https://testnet.bscscan.com/address/0xA6208AC5580d3e4bD38fA8CF2E61b5Aa8F6D63Ff) |
 | Confidential test dollars | [`0xbD875FBC6048461f703691793049Da082CeF9e78`](https://testnet.bscscan.com/address/0xbD875FBC6048461f703691793049Da082CeF9e78) |
 
