@@ -37,13 +37,13 @@ Put stocks onchain and anyone can read what you own, how much, and when you sell
 
 Here is a real one. Open any step:
 
-| Run 1 | What to look for |
+| Run 3 | What to look for |
 | :-- | :-- |
-| [Start](https://testnet.bscscan.com/tx/0x4096ea99b257db8db3f5bb36288249dad322d5cb4447163456cac57e210b0476) | Prices are fixed and orders close |
-| [Count](https://testnet.bscscan.com/tx/0x08501772cde65a2ac7b25eb78838f722288db708c85fac5535fce44f0c72fbcf) | Every plan is worked out while still encrypted |
-| [Open the totals](https://testnet.bscscan.com/tx/0x730e5d3eb730c15de55b9ec6b94c15dc88be3a56314af660d58573c2a43bdac5) | Four totals, with a proof that they are right |
-| [Collect the dollars](https://testnet.bscscan.com/tx/0xead66c63de917cb308eb77016c82236958101e7167393c024f0c294753aeb779) | One amount leaves the encrypted dollars |
-| [Trade](https://testnet.bscscan.com/tx/0xb6284c2afda63c85ef69bfd67be2f49d05064a661235620b2a155684fd326aa4) | The vault trades and opens again |
+| [Start](https://testnet.bscscan.com/tx/0xe65de9273175e90f2b149332d78ebd3a729d96f5b3ee3b10c00d07bdf174288f) | Prices are fixed and orders close |
+| [Count](https://testnet.bscscan.com/tx/0x7fc7adc1bad0b9422c92241be57f75ba1ca8e7138410fd33d4f79ef6c5d0c673) | Every plan is worked out while still encrypted |
+| [Open the totals](https://testnet.bscscan.com/tx/0x50181de20b9703ebcba57c2d8b7252efed8dd8e0b4c075b14f585c78731192a7) | Four totals, with a proof that they are right |
+| [Collect the dollars](https://testnet.bscscan.com/tx/0xf99bfdc4cc25e947f4c5244e3c04f415ad79f4f3bba2e77f3c53a6e1ed493d45) | One amount leaves the encrypted dollars |
+| [Trade](https://testnet.bscscan.com/tx/0xddc9ba1b0186c35c6d5983c58e138e79f4e7322dbbf027db651d2c4342e259e8) | The vault trades and opens again |
 
 ### Who can see what
 
@@ -79,6 +79,8 @@ This is a shortened sketch. The full contract also handles floors, goals, income
 | Vault | [`0x673b168f2fAb907De277dbB4B29a5D7d45fEa4C2`](https://testnet.bscscan.com/address/0x673b168f2fAb907De277dbB4B29a5D7d45fEa4C2) |
 | Gift box | [`0x8c5d8D909332E01894Aa52613813C70470E3Ef30`](https://testnet.bscscan.com/address/0x8c5d8D909332E01894Aa52613813C70470E3Ef30) |
 | Group jar | [`0xce720aaa2747F667084632eB5C394132E0496F64`](https://testnet.bscscan.com/address/0xce720aaa2747F667084632eB5C394132E0496F64) |
+| Shared accounts | [`0x856877b1f37D4Be7c48188e9418D7A026CA51692`](https://testnet.bscscan.com/address/0x856877b1f37D4Be7c48188e9418D7A026CA51692) |
+| Leaders | [`0x9B96fE819ed78652cbF94947C947F410E800EC47`](https://testnet.bscscan.com/address/0x9B96fE819ed78652cbF94947C947F410E800EC47) |
 | Sample market | [`0xA6208AC5580d3e4bD38fA8CF2E61b5Aa8F6D63Ff`](https://testnet.bscscan.com/address/0xA6208AC5580d3e4bD38fA8CF2E61b5Aa8F6D63Ff) |
 | Confidential test dollars | [`0xbD875FBC6048461f703691793049Da082CeF9e78`](https://testnet.bscscan.com/address/0xbD875FBC6048461f703691793049Da082CeF9e78) |
 
