@@ -37,13 +37,13 @@ Put stocks onchain and anyone can read what you own, how much, and when you sell
 
 Here is a real one. Open any step:
 
-| Run 4 | What to look for |
+| Run 5 | What to look for |
 | :-- | :-- |
-| [Start](https://testnet.bscscan.com/tx/0xafc944d33cae13cc8b2bb5c0268431a837fd49f91bdf3f8c7e629dcafc427cca) | Prices are fixed and orders close |
-| [Count](https://testnet.bscscan.com/tx/0x7f894ac7e2e3648023a189dc73a318d7539d58d9e850fc9d7a146e94660a2ebf) | Every plan is worked out while still encrypted |
-| [Open the totals](https://testnet.bscscan.com/tx/0x2a69419fe0adf15fd5604fa39b665dde891f0ad1d1bfedf9b5474c3aabf0c273) | Four totals, with a proof that they are right |
-| [Collect the dollars](https://testnet.bscscan.com/tx/0xc481a3d2df97291ed440e470ded8f12c3bc54757e5cbb996b2bd34cd38046d45) | One amount leaves the encrypted dollars |
-| [Trade](https://testnet.bscscan.com/tx/0xe981e577ad361b291adca4fb62423e6be26ec0fd324b1a1ce786dd8f26263fc3) | The vault trades and opens again |
+| [Start](https://testnet.bscscan.com/tx/0xc399e326d1448eacc77db21cccade4e7002cbd7e3634fbc4cdf773b6e6eaffad) | Prices are fixed and orders close |
+| [Count](https://testnet.bscscan.com/tx/0x599949994331cd94afdc3dc81bf94d950686f0b6a81b4ec1b84d9dc4ff0d4037) | Every plan is worked out while still encrypted |
+| [Open the totals](https://testnet.bscscan.com/tx/0xaed05bf5cc9786341ed9a240a6528defb2db7b14c9bb36b8144a25fdf6709a2f) | Four totals, with a proof that they are right |
+| [Collect the dollars](https://testnet.bscscan.com/tx/0x12e3f108c886776fb4ae329f463131273b240fd07889428bff8d7de4644ba102) | One amount leaves the encrypted dollars |
+| [Trade](https://testnet.bscscan.com/tx/0x630f3f0a0a24ac91ddea401298bacb75278584743bb3b8daa39446c6d4610053) | The vault trades and opens again |
 
 ### Who can see what
 
